@@ -1,0 +1,53 @@
+.precio-anterior{
+    font-size: 0.8rem;
+    text-decoration: line-through;
+    color: var(--color-gris-claro) !important;
+    margin-left: 10px;
+}
+
+
+.procentaje-descuento{
+    background-color: var(--color5);
+    font-size: 0.8rem;
+    color: var(--color-blanco);
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+
+.icono-vista-rapida{
+    position: absolute;
+    right: -10px;
+    top: 40px;
+    background-color: rgba(0, 0, 0, 0.4);
+    color: var(--color-blanco);
+    padding: 11px 15px;
+    border-radius: 50%;
+    opacity: 0;
+    transition: all ease-in-out .5s;
+    cursor: pointer;
+}
+
+.icono-vista-rapida-mostrar{
+    opacity: 1;
+    right: 10px;
+}
+
+.iconocarrito,.icono-eliminar{
+    cursor: pointer;
+    margin-left: 5px;
+}
+.iconocarrito:hover, .icono-eliminar:hover{
+    color: var(--color5);
+}
+
+.animate-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.animate-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
